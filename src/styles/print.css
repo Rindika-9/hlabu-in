@@ -1,0 +1,48 @@
+@media print {
+  /* Hide navigation and controls */
+  header,
+  nav,
+  button,
+  .no-print,
+  [role="navigation"] {
+    display: none !important;
+  }
+
+  /* Reset page */
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Optimize layout for printing */
+  .print-section {
+    page-break-inside: avoid;
+  }
+
+  /* Remove shadows and borders */
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  /* Ensure proper spacing */
+  .chord-sheet {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Make chords visible in print */
+  .chord-name {
+    color: black !important;
+    font-weight: bold !important;
+  }
+
+  /* Clean up page breaks */
+  h1, h2, h3 {
+    page-break-after: avoid;
+  }
+
+  pre, blockquote {
+    page-break-inside: avoid;
+  }
+}
